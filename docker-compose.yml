@@ -1,0 +1,16 @@
+services:
+  jarvis:
+    build: .
+    image: jarvis:latest
+    container_name: jarvis
+    ports:
+      - "8000:8000"
+    # Uncomment below to pass a real microphone/webcam through to the
+    # container on a Linux Docker host (not available on Docker Desktop for
+    # Mac/Windows). Voice and face-auth features still rely on Windows-only
+    # APIs in the code (SAPI5 TTS, cv2.CAP_DSHOW) and will not fully work
+    # even with devices attached - see DOCKER_README.md.
+    # devices:
+    #   - "/dev/snd:/dev/snd"
+    #   - "/dev/video0:/dev/video0"
+    restart: unless-stopped

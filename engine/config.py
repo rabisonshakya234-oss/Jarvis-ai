@@ -1,0 +1,2 @@
+ASSISTANT_NAME = "jarvis"
+LLM_KEY = "AQ.Ab8RN6KXvnBgtAnib2OO1QKYNnd3MA6a5BzvSqQAoVnGb8diog"
